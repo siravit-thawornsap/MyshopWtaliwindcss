@@ -1,0 +1,9 @@
+@import "tailwindcss";
+ @plugin "daisyui" {
+   themes: light --default;
+ }
+
+
+.container {
+  @apply max-w-full px-[1rem] xl:max-w-[1280px] mx-auto
+}

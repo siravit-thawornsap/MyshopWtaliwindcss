@@ -1,0 +1,440 @@
+---
+import CardItem from "../components/cardItem.astro";
+import "../style/global.css";
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body class="overflow-x-hidden">
+		<section class="bg-black text-center p-2 relative">
+			<div class="container">
+				<p class="text-white text-[11px] sm:text-sm md:text-xl inline-block">
+					Sign up and get 20% off to your first order.
+				</p>
+				<p class="text-white text-sm inline-block font-bold underline">
+					<a href="">Sign Up Now</a>
+				</p>
+				<button
+					type="button"
+					class="ml-auto text-white right-2 top-2 absolute hidden sm:block"
+				>
+					<a href="" class="test-white">X</a>
+				</button>
+			</div>
+		</section>
+
+		<nav>
+			<div class="container py-2 flex gap-4 items-center w-full">
+				<div class="flex items-center gap-2 md:gap-6">
+					<div class="drawer">
+						<input
+							id="my-drawer"
+							type="checkbox"
+							class="drawer-toggle"
+						/>
+						<div class="drawer-content">
+							<!-- Page content here -->
+							<label
+								for="my-drawer"
+								class="drawer-button md:hidden"
+								><img
+									src="https://placehold.co/50x50"
+									class="md:hidden"
+									alt=""
+								/>
+							</label>
+						</div>
+						<div class="drawer-side">
+							<label
+								for="my-drawer"
+								aria-label="close sidebar"
+								class="drawer-overlay"></label>
+							<ul
+								class="menu bg-base-200 text-base-content min-h-full w-80 p-4"
+							>
+								<!-- Sidebar content here -->
+								<li><a href="" class="text-lg">Shop</a></li>
+								<li><a href="" class="text-lg">On Sale</a></li>
+								<li><a href="" class="text-lg">About</a></li>
+								<li><a href="" class="text-lg">Contact</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<img src="https://placehold.co/180x70" alt="" />
+					<ul
+						class="hidden md:flex gap-6 items-center whitespace-nowrap"
+					>
+						<li><a href="" class="text-lg">Shop</a></li>
+						<li><a href="" class="text-lg">On Sale</a></li>
+						<li><a href="" class="text-lg">About</a></li>
+						<li><a href="" class="text-lg">Contact</a></li>
+					</ul>
+				</div>
+				<div class="hidden md:flex flex-1">
+					<input
+						type="search"
+						class="bg-gray-200 w-full p-2 rounded-full"
+						placeholder="search"
+					/>
+				</div>
+				<div class="flex gap-2 ml-auto md:ml-0">
+					<img src="https://placehold.co/50x50" alt="" />
+					<img src="https://placehold.co/50x50" alt="" />
+				</div>
+			</div>
+		</nav>
+
+		<header>
+			<div class="py-6 container bg-[#F2F0F1]">
+				<div
+					class="flex justify-items-center gap-1 flex-col md:flex-row"
+				>
+					<section class="self-center">
+						<section>
+							<h1 class="md:text-6xl text-4xl font-extrabold">
+								<p>FIND CLOTHES</p><p>THAT MATCHES</p>
+								<p>YOUR STYLE</p>
+							</h1>
+							<p
+								class="text-sm font-light text-gray-500 md:w-[500px]"
+							>
+								Browse through our diverse range of meticulously
+								crafted garments, designed to bring out your
+								individuality and cater to your sense of style.
+							</p>
+							<button class="mt-4 w-full md:w-auto">
+								<a
+									class="hover:bg-gray-600 transition duration-200 inline-block bg-black px-16 py-4 rounded-full text-white
+									md:w-auto w-full"
+								>
+									Shop Now
+								</a>
+							</button>
+						</section>
+						<section>
+							<div class="mt-5 grid grid-cols-2 md:grid-cols-3 gap-y-2">
+								<div class="stat-item  justify-self-end ">
+									<strong>200+</strong>
+									<p>International Brands</p>
+								</div>
+								<div class="stat-item grid-">
+									<strong>2000+</strong>
+									<p>High-Quality Products</p>
+								</div>
+								<div class="stat-item col-span-2 md:col-span-1 justify-self-center md:border-l-2 md:border-gray-400" >
+									<strong>30000+</strong>
+									<p>Happy Customers</p>
+								</div>
+							</div>
+						</section>						
+					</section>
+					<section class="justify-self-center">
+						<img
+							src="https://placehold.co/800x800"
+							alt=""
+							class="max-w-full"
+						/>
+					</section>
+				</div>
+			</div>
+		</header>
+		
+
+		<section class="bg-black py-6">
+			<section class="container">
+				<div class="flex gap-4 flex-wrap justify-center">
+					<img src="https://placehold.co/150x50" alt="" />
+					<img src="https://placehold.co/150x50" alt="" />
+					<img src="https://placehold.co/150x50" alt="" />
+					<img src="https://placehold.co/150x50" alt="" />
+					<img src="https://placehold.co/150x50" alt="" />
+				</div>
+			</section>
+		</section>
+
+		<section class="py-12">
+			<div class="container">
+				<h1 class="text-4xl font-extrabold text-center mb-6">
+					NEW ARRIVALS
+				</h1>
+				<ul class="flex gap-4 overflow-x-auto">
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						sale="20"
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						sale="25"
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						price={100}
+					/>
+				</ul>
+			</div>
+
+			<div class="text-center mt-6">
+				<a
+					href="#"
+					class="py-3 px-24 border-1 border-gray-300 rounded-full inline-block"
+					>view all</a
+				>
+			</div>ss
+		</section>
+
+		<section class="py-12">
+			<div class="container">
+				<h1 class="text-4xl font-extrabold text-center mb-6">
+					NEW ARRIVALS
+				</h1>
+				<ul class="flex gap-4 overflow-x-auto">
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						sale="20"
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						sale="25"
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={3.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={5}
+						price={100}
+					/>
+					<CardItem
+						image="https://placehold.co/200x200"
+						title="Product 1"
+						star={4.5}
+						price={100}
+					/>
+				</ul>
+			</div>
+
+			<div class="text-center mt-6">
+				<a
+					href="#"
+					class="py-3 px-24 border-1 border-gray-300 rounded-full inline-block"
+					>view all</a
+				>
+			</div>
+		</section>
+
+		<section>
+			<div class="container">
+				<div class="rounded-2xl bg-gray-100 p-6md:p-12">
+					<h1 class="text-4xl font-extrabold text-center my-6">
+						BROWSE BY DRESS STYLE
+					</h1>
+					<ul class="grid grid-cols-1 md:grid-cols-8 gap-4">
+						<li
+							class="dress-style-items col-span-1 md:col-span-5"
+							style="background-image: url(https://placehold.co/400x400/white/black);"
+						>
+							<a href="">Casual</a>
+						</li>
+						<li
+							class="dress-style-items col-span-1 md:col-span-3"
+							style="background-image: url(https://placehold.co/400x400/white/black);"
+						>
+							<a href="">Formal</a>
+						</li>
+						<li
+							class="dress-style-items col-span-1 md:col-span-3"
+							style="background-image: url(https://placehold.co/400x400/white/black);"
+						>
+							<a href="">Party</a>
+						</li>
+						<li
+							class="dress-style-items col-span-1 md:col-span-5"
+							style="background-image: url(https://placehold.co/400x400/white/black);"
+						>
+							<a href="">Gym</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<div class="container">
+				<h2 class="text-4xl font-extrabold my-12">
+					OUR HAPPY CUSTOMERS
+				</h2>
+				<ul class="flex grid-rows-1 overflow-x-auto">
+					<li
+						class="flex min-w-[300px] flex-col m-4 border-2 border-gray-200 p-4 rounded-2xl space-y-2"
+					>
+						<span>x x x x x</span>
+						<h3>Name</h3>
+						<p class="text-gray-400">
+							Lorem ipsum dolor, sit amet consectetur adipisicing
+							elit. Ut et iure magni veniam beatae quae eum nihil,
+							dolores fugit aliquid.
+						</p>
+					</li>
+					<li
+						class="flex min-w-[300px] flex-col m-4 border-2 border-gray-200 p-4 rounded-2xl space-y-2"
+					>
+						<span>x x x x x</span>
+						<h3>Name</h3>
+						<p class="text-gray-400">
+							Lorem ipsum dolor, sit amet consectetur adipisicing
+							elit. Ut et iure magni veniam beatae quae eum nihil,
+							dolores fugit aliquid.
+						</p>
+					</li>
+					<li
+						class="flex min-w-[300px] flex-col m-4 border-2 border-gray-200 p-4 rounded-2xl space-y-2"
+					>
+						<span>x x x x x</span>
+						<h3>Name</h3>
+						<p class="text-gray-400">
+							Lorem ipsum dolor, sit amet consectetur adipisicing
+							elit. Ut et iure magni veniam beatae quae eum nihil,
+							dolores fugit aliquid.
+						</p>
+					</li>
+					<li
+						class="flex min-w-[300px] flex-col m-4 border-2 border-gray-200 p-4 rounded-2xl space-y-2"
+					>
+						<span>x x x x x</span>
+						<h3>Name</h3>
+						<p class="text-gray-400">
+							Lorem ipsum dolor, sit amet consectetur adipisicing
+							elit. Ut et iure magni veniam beatae quae eum nihil,
+							dolores fugit aliquid.
+						</p>
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<section>
+			<div class="container">
+				<div
+					class="flex items-center md:flex-row flex-col bg-black p-6 rounded-4xl relative top-18 gap-4 justify-items-around"
+				>
+					<div
+						class="item-center text-2xl sm:text-3xl md:text-4xl font-extrabold text-white flex-1"
+					>
+						<h2 class="whitespace-nowrap">STAY UPTO DATE ABOUT <br />OUR LATEST OFFERS</h2>
+					</div>
+					<div class="max-w-sm space-y-3">
+						<input
+							type="text"
+							class="pl-3 py-2 rounded-full bg-gray-200 w-full"
+							placeholder="Enter your email"
+						/>
+						<button
+							type="button"
+							class="py-2 rounded-full bg-gray-200 whitespace-nowrap w-full"
+							>Subscribe to Newsletter</button
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="bg-neutral-300">
+			<div class="container">
+				<section class="flex pt-24">
+					<div class="flex gap-4 items-center justify-center flex-wrap">
+						<img src="https://placehold.co/200x80" alt="" />
+						<ul class="flex gap-2">
+							<li>Contact</li>
+							<li>About</li>
+							<li>FAQ</li>
+							<li>Help</li>
+						</ul>
+						<p class="text-lg text-gray-400">policy and terms</p>
+					</div>
+					<div></div>
+				</section>
+				<section class="py-4">
+					<p class="text-sm text-gray-500 whitespace-nowrap">
+						Shop.co © 2000-2023, All Rights Reserved
+					</p>
+				</section>
+			</div>
+		</footer>
+	</body>
+</html>
+
+<style>
+	@reference 'tailwindcss';
+	.stat-item {
+		@apply px-4 nth-[2]:border-l-2 nth-[2]:border-gray-400;
+	}
+	.stat-item strong {
+		@apply text-3xl font-bold;
+	}
+	.stat-item p {
+		@apply text-sm font-light text-gray-500;
+	}
+	.dress-style-items {
+		@apply bg-white h-40 block rounded-4xl pt-2 pl-4 text-2xl font-bold  bg-cover bg-center;
+	}
+</style>

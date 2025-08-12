@@ -1,0 +1,72 @@
+---
+const { image, title, star, price, sale } = Astro.props;
+---
+
+<div class="flex flex-col gap-4 p-2">
+    <a href="">
+        <img src={image} alt={title} class="w-full rounded-2xl" />
+        <div class="mr-auto pr-12 space-y-1">
+            <h3>{title}</h3>
+            <p class="mt-2 text-yellow-400 flex items-center">
+                {
+                    Array.from({ length: Math.floor(star) }).map((_, i) => (
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                fill="currentColor"
+                                d="m5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"
+                            />
+                        </svg>
+                    ))
+                }
+                {
+                    star % 1 !== 0 && (
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="24"
+                            height="24"
+                            viewBox="0 0 24 24"
+                        >
+                            <path
+                                fill="currentColor"
+                                d="m15.15 16.85l-.825-3.6l2.775-2.4l-3.65-.325l-1.45-3.4v7.8zM5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"
+                            />
+                        </svg>
+                    )
+                }
+                {
+                    Array.from({ length: 5 - Math.ceil(star) }).map((_, i) => (
+                        <svg
+                            class="w-5 h-5 flex-none text-gray-300"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 24 24"
+                            aria-hidden="true"
+                        >
+                            <path
+                                fill="currentColor"
+                                d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19
+                     8.63 2 9.24l5.46 4.73L5.82 21z"
+                            />
+                        </svg>
+                    ))
+                }
+                <span class="text-black ml-2 text-sm">{star.toFixed(1)}/5.0</span>
+            </p>
+            <div class="flex gap-1 items-center">
+                {
+                    sale ? (
+                        <p>${price -(price * (sale/100))}</p>
+                        <p class="line-through">${price}</p>
+                        <p class="bg-red-100 text-red-500 p-1 rounded-full inline-block">-{sale}%</p>
+                    ) : (
+                        <p>${price}</p>
+                    )
+                }
+            </div>
+        </div>
+    </a>
+</div>
