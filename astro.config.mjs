@@ -6,4 +6,6 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  site: 'https://siravit-thawornsap.github.io',
+  base: '/MyshopWtaliwindcss',
 });
